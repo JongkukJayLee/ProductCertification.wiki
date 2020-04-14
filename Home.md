@@ -32,3 +32,17 @@ Product Certification system relates to E-Comm and Nutritional Contents.
 Below diagram shows Product Certification’s business cases.
 
 ![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/prodcert1.jpg)
+
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/prodcert2.jpg)
+
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/prodcert3.jpg)
+
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/prodcert4.jpg)
+
+
+
+
+
