@@ -12,11 +12,42 @@ GS1 Canada Product Certification (PC) PharmacySync is a batch job to migrate pha
 
 (1) Add/Delete/Change the mapping configuration of "ProcessConfig.xml" in org-gs1ca-contentcertification-pharmacysync
 
+* Find Attributes in attribute guide
+
+**Product Certification 3.0 Attribute Guide(v4)**:
+https://gs1ca.sharepoint.com/:x:/r/sites/SET2-CertificationandValidation/_layouts/15/Doc.aspx?sourcedoc=%7B637E9D31-F938-42EE-8D41-1E09ABE17662%7D&file=Product%20Certification%203.0%20Attribute%20Guide(v4)%20-%20Editable.xlsx&action=default&mobileredirect=true
+
+``` sql
+select * from M_Attribute where englishName like ‘%Variant%'
+select * from businessProcessField where fid in ( '6885’, '6895’ )
+and BusinessProcessId = 146 
+
+select * from M_Attribute where englishName like ‘%Sub Brand Name%'
+select * from businessProcessField where fid in ('25060’, '25065')
+and BusinessProcessId = 146 
+```
+
+* Add attribute codes in ProcessConfig.xml
+
+```
+Sub Brand Name (English)	CC_100130	25060
+Sub Brand Name (French)	CC_100140	25065
+Variant (English)	CC_100070	6885
+Variant (French)	CC_100080	6895
+```
+
+* Check/Add Codes in M_Attribute and BusinessProcessField Table in NextGen DB
+
+
+
+
+
 ### Test Steps
 
 (1) Add/Delete/Change attributes or code list on ProSync
 
-* Check if it shows the successful message after changing attributes on ProSync
+* Check if it shows the successful message after changing attributes on ProSync (https://prosyncqa.gs1ca.org/eev3/ss/servlet/Home/)
+
 
 (2) Run migration inbound manually
 
@@ -33,14 +64,6 @@ ex)
 
 * Check if 146 business process ran and attributes are migrated properly
 
-``` sql
-select s.DateUpdated, * from eev1_nextgen.dbo.tradeitemkey tk inner join  eev1_nextgen.dbo.TradeItemInBusinessProcess tbp on 
-tk.itemid = tbp.itemid   and tbp.BusinessProcessID in ( 146, 176, 32)
-inner join eev1_nextgen.dbo.TradeItemDataSnapshot s on tbp.id = s.id
-where tk.itemid = 247988
-order by s.dateupdated desc 
-```
-
 (3) Run GTIN DIN Sync manually
 
 (4) Run PharmaSync
@@ -48,6 +71,14 @@ order by s.dateupdated desc
 (5) Run BundleCreation
 
 * The batch job will run every 5 minutes.
+
+``` sql
+select s.DateUpdated, * from eev1_nextgen.dbo.tradeitemkey tk inner join  eev1_nextgen.dbo.TradeItemInBusinessProcess tbp on 
+tk.itemid = tbp.itemid   and tbp.BusinessProcessID in ( 146, 180, 174, 32)
+inner join eev1_nextgen.dbo.TradeItemDataSnapshot s on tbp.id = s.id
+where tk.itemid = 247988
+order by s.dateupdated desc 
+```
 
 (6) Request API of Product Certification
 
