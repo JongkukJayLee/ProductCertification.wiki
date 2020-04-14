@@ -138,6 +138,74 @@ Figure2-3 shows how to flow nutritional data when users send physical products t
 
 ⑬ Users can see product information in World E-COM in Brandbank system.
 
+### _**3. System Architecture**_
+
+GS1 Canada Product Certification’s core technical solution is Spring Batch. The goal of Spring Batch is to provide an open-source batch-oriented framework that effectively addresses the most common needs of batch applications.
+ 
+Figure1-1. Spring Batch Architecture Main Concept
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/prodcert5.jpg)
+
+**3-1. Core Modules**
+
+* Alert Notification: org-gs1ca-contentcertification-alert-notification
+
+* API: org-gs1ca-contentcertification-api
+
+* Bundle Creation: org-gs1ca-contentcertification-bundlecreation
+
+* Business Rules: org-gs1ca-contentcertification-businessrules
+
+* Content Package Model: org-gs1ca-contentcertification-contentpackage-model
+
+* Content Package3: org-gs1ca-contentcertification-contentpackage3
+
+* CP2 ASYNC: org-gs1ca-contentcertification-cp2async
+
+* Extract Product data: org-gs1ca-contentcertification-dataextract-productdata
+
+* Extract Product Summary: org-gs1ca-contentcertification-dataextract-productsummary
+
+* Extract Service Summary: org-gs1ca-contentcertification-dataextract-servicesummary
+
+* Distributable: org-gs1ca-contentcertification-distributable
+
+* Domain: org-gs1ca-contentcertification-domain
+
+* Ecom Sync: org-gs1ca-contentcertification-ecomsync
+
+
+org-gs1ca-contentcertification-email
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
