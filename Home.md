@@ -33,14 +33,110 @@ Below diagram shows Product Certification’s business cases.
 
 ![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/prodcert1.jpg)
 
+There are three business cases: 
+
+* GDSN: Register Product Information to Global Data Synchronized Network (GDSN)
+* Physical Products Submission: Send Real Products to I&V Montreal Office 
+* E-Submission: Send Digital Images to I&V system
+
+**2.1	Registering to GDSN**
+
+Brand Owners can register product data including images to Global Data Synchronized Network (GDSN). GS1 global office provides the register web pages to Member Organization like GS1 Canada. GS1 Canada can provide the access to the register pages to Brand Owners.
+
+Figure2-1 shows the whole workflows. In this session, we will see the first workflow, Register-To-GDSN. Below shows the flow for Register-To-GDSN case.
 
 ![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/prodcert2.jpg)
 
+① Users can be Brand Owner or GS1 Canada.
+
+② Users register product information including images to Global Data Synchronised Network (GDSN).
+
+③ Data is now in GDSN system. 
+
+④ GDSN system runs scheduler and exports data to E-COM system. 
+
+⑤ Data is now in E-COM system.
+
+⑥ E-COM system loads products data onto PCM in Brandbank.
+
+⑦ Data is now in Brandbank.
+
+⑧ GS1 Canada checks the quality of product information and flows data to Product Certification system.
+
+⑨ Data is now in Product Certification system.
+
+⑩ Users validate/certify product data and changes status.
+
+⑪ World E-COM extracts product data in status ‘activate’.
+
+⑫ World E-COM shows the product data certified in Product Certification system.
+
+⑬ Users can see product information in World E-COM in Brandbank system.
+
+
+**2.2	Sending Physical Products**
+
+Brand Owners can send real products to I&V team, which is run in GS1 Canada Montreal office. GS1 Canada Montreal office will take pictures of the products and manages the products images and information. They will use the images 4 parts: Planogram, Marketing, E-COM, and Nutritional. E-COM and Nutritional relates to Product Certification system. So, there are two workflows: when product data flows to E-COM system and when product data flows to Nutritional system.
+In the figure2-1, blue line shows the flow with the E-COM. In this session, we will see the case of when users send physical products and the information flows to E-COM system.
 
 ![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/prodcert3.jpg)
 
+① Users can be Brand Owner or GS1 Canada.
+
+② Users send physical E-commerce product to GS1 Canada I&V team.
+
+③ Physical E-commerce Products are now in I&V team in Montreal. 
+
+④ I&V team will take pictures of the products and send the digital product images/attributes to E-COM system. 
+
+⑤ Data is now in E-COM system.
+
+⑥ E-COM system loads products data onto PCM in Brandbank.
+
+⑦ Data is now in Brandbank.
+
+⑧ GS1 Canada checks the quality of product information and flows data to Product Certification system.
+
+⑨ Data is now in Product Certification system.
+
+⑩ Users validate/certify product data and changes status.
+
+⑪ World E-COM extracts product data in status ‘activate’.
+
+⑫ World E-COM shows the product data certified in Product Certification system.
+
+⑬ Users can see product information in World E-COM in Brandbank system.
+
+Another workflow of when physical products are sent to I&V team, is to flow data to Nutritional system.
+Figure2-3 shows how to flow nutritional data when users send physical products to I&V team.
 
 ![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/prodcert4.jpg)
+
+① Users can be Brand Owner or GS1 Canada.
+
+② Users send physical Nutritional product to GS1 Canada I&V team.
+
+③ Physical Nutritional Products are now in I&V team in Montreal. 
+
+④ I&V team will take pictures of the products. 
+
+⑤ I&V checks if the product information is in CRM.
+
+⑥ If not existing in CRM, data flows to Pirel system.
+
+⑦ If existing in CRM, data flows to DAR system
+
+⑧ Data is now in Pirel system.
+
+⑨ Data is now in DAR system.
+
+⑩ Pirel and DAR flow Data to Product Certification.
+ 
+⑪ Data is now in Product Certification system.
+
+⑫ Users validate/certify product data and changes status.
+
+⑬ Users can see product information in World E-COM in Brandbank system.
 
 
 
