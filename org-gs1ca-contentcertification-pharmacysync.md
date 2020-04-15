@@ -17,32 +17,43 @@ GS1 Canada Product Certification (PC) PharmacySync is a batch job to migrate pha
 **Product Certification 3.0 Attribute Guide(v4)**:
 https://gs1ca.sharepoint.com/:x:/r/sites/SET2-CertificationandValidation/_layouts/15/Doc.aspx?sourcedoc=%7B637E9D31-F938-42EE-8D41-1E09ABE17662%7D&file=Product%20Certification%203.0%20Attribute%20Guide(v4)%20-%20Editable.xlsx&action=default&mobileredirect=true
 
-``` sql
-select * from M_Attribute where englishName like ‘%Variant%'
-select * from businessProcessField where fid in ( '6885’, '6895’ )
-and BusinessProcessId = 146 
+**Pharama_Product Certification 3.0 Attribute Guide_9.0**:
+https://gs1ca.sharepoint.com/:x:/s/SET2-CertificationandValidation/EUM8hXLpvnZOp9my6aiBp6oB_XrBBlgiHFCdslCcxEeQtw?e=HPlUpX
 
-select * from M_Attribute where englishName like ‘%Sub Brand Name%'
-select * from businessProcessField where fid in ('25060’, '25065')
-and BusinessProcessId = 146 
+Check Metadata: 
+
+``` sql
+select * from M_Attribute where englishName like '%WHMIS%'
+
+select * from M_Attribute where englishName like '%Packaging Form%’
+
+select * from businessProcessField where fid in ( '2210', 'ECC_IandV_PackagingForm' ) and BusinessProcessId in (146, 174) 
+
+select * from businessProcessField where fid in ( '6590', '6595' ) and BusinessProcessId in (146, 174)
 ```
 
 * Add attribute codes in ProcessConfig.xml
 
 ```
-Sub Brand Name (English)	CC_100130	25060
-Sub Brand Name (French)	CC_100140	25065
-Variant (English)	CC_100070	6885
-Variant (French)	CC_100080	6895
+Packaging Form	ECC_IandV_PackagingFormForm	2210
+WHMIS	6595	                                6590
+
 ```
 
 * Check/Add Codes in M_Attribute and BusinessProcessField Table in NextGen DB
 
+```
+insert into businessProcessField (BusinessProcessID, FID) values (174, '6595');
 
-
+insert into businessProcessField (BusinessProcessID, FID) values (174, 'ECC_IandV_PackagingForm');
+```
 
 
 ### Test Steps
+
+Pre-Condition: 
+
+- Prepare Pharma GTIN: 987643276422
 
 (1) Add/Delete/Change attributes or code list on ProSync
 
