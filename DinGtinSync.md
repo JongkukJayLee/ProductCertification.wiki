@@ -26,11 +26,11 @@ Dockerfile: defines the containerization process
 
 pom.xml: maven file
 
+GS1 Canada DIN GTIN Sync has been implemented in Spring Batch. In the computer area, batch processing is the running of "jobs that can run without end-user interaction or can be scheduled to run as resources permit."
 
-## Deployment Configration
+Below figure shows the "Activity Diagram" of this application, which is generated from dinsync-etl.xml. 
 
-
-
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/dingtinsync/d7.jpg)
 
 ## Environment Variables
 
@@ -66,6 +66,9 @@ Config map properties are replaced in running application to provide the environ
 This figure shows the example of how to use Config Map.
 
 ![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/dingtinsync/d6.jpg)
+
+## Deployment Configration
+
 
 
 
