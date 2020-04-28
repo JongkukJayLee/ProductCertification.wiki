@@ -50,6 +50,13 @@ Below figure shows each staging libraries:
 
 ### Variables
 
+These variables in library is consumed in several configuration files over application such as config.yaml, cronjob.yaml, azure-pipeline.yml, and Dockerfile and so on.
+
+This figure shows the how to use the library variables in the configuration files.
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/dingtinsync/d5.jpg)
+
+
 ### Properties
 
 
