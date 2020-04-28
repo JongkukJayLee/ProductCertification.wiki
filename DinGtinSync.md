@@ -11,7 +11,8 @@ Figure1 shows the Rx DIN data-flow captured to PharmaSync.
 
 ## Source Code
 
-DinGtinSync source codes exist in https://tfs.gs1ca.org/Products/Product%20Certification/_git/DinGtinSync.
+DinGtinSync source codes exist in Git repository in Azure DevOps.
+(https://tfs.gs1ca.org/Products/Product%20Certification/_git/DinGtinSync)
 
 ![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/dingtinsync/d2.jpg)
 
@@ -26,23 +27,26 @@ Dockerfile: defines the containerization process
 pom.xml: maven file
 
 
-
-
-
-
-
-
- 
-
-
- 
-
- 
-
 ## Deployment Configration
 
 
+
+
 ## Environment Variables
+
+When we define variable group in Library, we can use it over the application.
+
+In DinGtinSync application, we define "DinGtinSync" variable group library.
+
+Below figure shows the "DinGtinSync" variable group library.
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/dingtinsync/d3.jpg)
+
+Also, this application uses other library group for each staging (QA/UAT/Prod).
+
+Below figure shows each staging libraries: 
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/dingtinsync/d4.jpg)
 
 ### Variables
 
