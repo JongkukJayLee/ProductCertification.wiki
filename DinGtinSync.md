@@ -56,8 +56,25 @@ This figure shows the how to use the library variables in the configuration file
 
 ![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/dingtinsync/d5.jpg)
 
-
 ### Properties
+
+In the 00_config.yaml, we can define Kubernetes ConfigMap object, which includes the application environment properties. In the traditional way, we defined it in properties files or configuration Java files.
+
+Usually, library variables are replaced in building and deploying time to provide the building and deploying environment.
+Config map properties are replaced in running application to provide the environmental values to application.
+
+This figure shows the example of how to use Config Map.
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/dingtinsync/d6.jpg)
+
+
+
+
+
+
+
+
+
 
 
 
