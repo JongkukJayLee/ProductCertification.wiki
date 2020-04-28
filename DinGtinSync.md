@@ -7,5 +7,5 @@ GS1 Canada Product Certification (PC) PharmacySync is a ETL (Extract, Transform,
 
 Figure1 shows the Rx DIN data-flow captured to PharmaSync.
 
-
+https://github.com/JongkukJayLee/ProductCertification/blob/master/images/dingtinsync/d1.jpg
 
