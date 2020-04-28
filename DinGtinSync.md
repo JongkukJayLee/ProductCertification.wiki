@@ -3,4 +3,9 @@
 
 **Overview**
 
-GS1 Canada Product Certification (PC) PharmacySync is a batch job to migrate pharmaceutical data from "GTIN DIN Sync" Storge to "Bundle Creation" Storge. Through this process, PC subscribers are able to see pharmaceutical attributes, which are captured in "ProSync" or "Rx DIN", on Product Certification UI. Figure1 shows the data flow from ProSync or Rx DIN to PC user interface.
+GS1 Canada Product Certification (PC) PharmacySync is a ETL (Extract, Transform, Load) batch job to flow pharmaceutical RX (Prescription) DIN (Drug Identification Number) data that has been captured to "Pharma Sync" Input Bucket.
+
+Figure1 shows the Rx DIN data-flow captured to PharmaSync.
+
+
+
