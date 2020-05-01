@@ -1,3 +1,15 @@
+## Overview: 
+
+>GS1 Canada Product Certification Product Data Extract is an application to extract a report file of product data when subscribers request product data on the MyGS1 website. The extracted report is stored in the IBM Cloud persistent storage named “contentcertification”, and the application sent the subscribers an email with the link of the report file in the storage. Finally, the subscribers can download the report file by clicking the link in the email.
+
+When the subscribers downloads the report file, the endpoint of the link points “CloudFileManager” application, which has roles to receive the client’s requests and upload/download files.
+
+This diagram shows the process-flow of extracting/downloading reports.
+
+
+
+
+
 Process transition:
 
 ProductDataExtractProcess.java
