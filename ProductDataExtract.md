@@ -6,7 +6,7 @@ When the subscribers downloads the report file, the endpoint of the link points 
 
 This diagram shows the process-flow of extracting/downloading reports.
 
-
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/dingtinsync/d1.jpg)
 
 
 
