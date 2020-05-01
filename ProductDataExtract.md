@@ -100,7 +100,50 @@ write() {
 
 ⑦ It changes the request Status to "COMPLETED", and the transition will go to ③.
 
+Maintenance Process:
 
+See user story: 
+
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde3.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde4.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde5.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde6.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde7.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde8.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde9.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde10.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde11.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde12.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde13.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde14.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde15.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde16.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde17.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde18.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde19.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde20.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde21.jpg)
+
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde22.jpg)
 
 
 
