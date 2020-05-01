@@ -8,7 +8,7 @@ When the subscribers downloads the report file, the endpoint of the link points 
 
 ## Source Code
 
-This diagram shows the process-flow of extracting/downloading reports.
+__This__ diagram shows the process-flow of extracting/downloading reports.
 
 ![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde2.jpg)
 
@@ -29,7 +29,7 @@ call ProductDataExtractor.executeExtraction()
 ``` java
 ProductDataExtractor.java
 
-call productDataService.**findByStatus**(RequestStatus.NEW)
+call productDataService.findByStatus(RequestStatus.NEW)
 
 for(ProductDataRequest request: requests){
     
