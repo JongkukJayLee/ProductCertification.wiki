@@ -6,36 +6,30 @@
 
 When the subscribers downloads the report file, the endpoint of the link points “CloudFileManager” application, which has roles to receive the client’s requests and upload/download files.
 
+## Source Code
+
 This diagram shows the process-flow of extracting/downloading reports.
 
 ![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/productdataextract/pde2.jpg)
 
+We can start this application by issuing : "Java -jar <jar filename> start" in command line.
 
-① 
-② 
-③ 
-④ 
-⑤ 
-⑥ 
-⑦ 
-
-Process transition:
-
+```java
 ProductDataExtractProcess.java
 
-Java -jar <jar filename> start
-
-call main() --> 
-
-call process.start() --> 
-
+call main()
+call process.start() 
 call ProductDataExtractor.executeExtraction()
+```
 
+① Subscribers request the product data report in MyGS1 Website after loggin on. The request information will be stored with "IN_PROGRESS" status in ProductDataReportRequest table in EEV1_ContentCertification DB.
+
+② ProductDataExtract application will loop and search the "IN_PROGRESS" status rows every 5 seconds.
+
+``` java
 ProductDataExtractor.java
 
 call productDataService.**findByStatus**(RequestStatus.NEW)
-
-``` java
 
 for(ProductDataRequest request: requests){
     
@@ -44,11 +38,8 @@ for(ProductDataRequest request: requests){
     call executeExtractRequest(request);
 }
 
-```
-
 call buildDataExtractContext(request)
 
-``` java
     DataExtractContext extractContext = buildDataExtractContext(request);
     ExtractProgress progress = new ExtractProgress(request, extractContext);
     
@@ -56,8 +47,10 @@ call buildDataExtractContext(request)
     call executeExtraction(request,extractContext, progress); -->
     
     progress.end(completed);
+
 ```
 
+③ If there are the "IN_PROGRESS" status rows, it will do the nested loop. If there is no next row, then it escapes the loop.
 ``` java
 
 totalCandidates = getCandidateCount()
@@ -77,7 +70,7 @@ while(totalCandidates > nextRow) {
     nextRow = page * pageSize;
 }
 ```
-
+④ It extracts product data for a request row.
 ``` java
 
 if(type.equals(CertificationType.Pharmaceutical)){
@@ -87,6 +80,7 @@ else
 
 call writer.write(productDataMap);
 ```
+⑤ It generates an excel with the extracted product data.
 
 ProductDataWorkBookWriter.java
 
@@ -101,9 +95,18 @@ write() {
     this.wb.write(this.outputStream);
 
 }
-
-
 ```
+⑥ It creates the zip file with the excel file.
+
+⑦ It changes the request Status to "COMPLETED", and the transition will go to ③.
+
+
+
+
+
+
+
+
 
 
 
