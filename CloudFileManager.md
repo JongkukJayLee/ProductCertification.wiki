@@ -11,4 +11,21 @@ This figure shows the system diagram of CloudFileManager.
 
 ![cfm1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm1.jpg)
 
+Definition of the working files
+-------------------------------
 
+__src/main/resources/application.properties__
+
+* A configration file where we can set the maximum upload file size, request size, and a file upload/download directory
+
+__org.gs1ca.cloudfilemanagerapi.service.FileStorageProperties.java__
+
+* With @ConfigurationProperties annotation, we can automatically bind the properties defined in the application.properties file to a POJO class
+
+org.gs1ca.cloudfilemanagerapi.CloudfilemanagerApiApplication
+
+* With @EnableConfigurationProperties annotation, application can load and use the property values where are in application.properties
+
+org.gs1ca.cloudfilemanagerapi.controller.FileManagerController
+
+* This class is a controller, which is written the REST APIs for uploading and downloading files, uses FileStorageService for storing files in the file system and retrieving them. It returns a payload of type UploadFileResponse after the upload is completed. 
