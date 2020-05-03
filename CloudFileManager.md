@@ -11,20 +11,20 @@ This figure shows the system diagram of CloudFileManager.
 
 ![cfm1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm1.jpg)
 
-Definition of the working files
+Definition of the working classes
 -------------------------------
 
 __src/main/resources/application.properties__
 
-* A configration file where we can set the maximum upload file size, request size, and a file upload/download directory
+* This class is a configuration file where we can set the maximum upload file size, request size, and a file upload/download directory
 
 __org.gs1ca.cloudfilemanagerapi.service.FileStorageProperties.java__
 
-* With @ConfigurationProperties annotation, we can automatically bind the properties defined in the application.properties file to a POJO class
+* This class is a property binder, which with @ConfigurationProperties annotation, automatically binds the properties defined in the application.properties file to a POJO class.
 
 __org.gs1ca.cloudfilemanagerapi.CloudfilemanagerApiApplication__
 
-* With @EnableConfigurationProperties annotation, application can load and use the property values where are in application.properties
+* This is a start application, which with @EnableConfigurationProperties annotation, loads and uses the property values where are in application.properties.
 
 __org.gs1ca.cloudfilemanagerapi.controller.FileManagerController__
 
@@ -32,12 +32,26 @@ __org.gs1ca.cloudfilemanagerapi.controller.FileManagerController__
 
 * This has 3 essential methods:
 
-  * uploadFile: upload a sigle file requested
+  * uploadFile: this method uploads a single file requested
   
-  * uploadMultipleFiles: upload mutiple files requested
+  * uploadMultipleFiles: this method uploads multiple files requested
   
-  * downloadFile: download a sigle file request
+  * downloadFile: this method downloads a single file request
 
+__org.gs1ca.cloudfilemanagerapi.service.UploadFileResponse__
 
+* This class is a model class that returns the response from the /uploadFile and /uploadMultipleFiles in FileManagerController.
+
+__org.gs1ca.cloudfilemanagerapi.service.UploadFileResponse.FileStorageService__
+
+* This class is a service for storing files in the file system and retrieving them. 
+
+__org.gs1ca.cloudfilemanagerapi.service.FileStorageException__
+
+* This class throws an exception when an unexpected situation occurs while storing a file in the file system.
+
+__org.gs1ca.cloudfilemanagerapi.service.CFMFileNotFoundException__
+
+* This class throws an exception when a file that the user is trying to download is not found.
 
 
