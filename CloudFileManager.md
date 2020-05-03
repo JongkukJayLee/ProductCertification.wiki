@@ -22,10 +22,22 @@ __org.gs1ca.cloudfilemanagerapi.service.FileStorageProperties.java__
 
 * With @ConfigurationProperties annotation, we can automatically bind the properties defined in the application.properties file to a POJO class
 
-org.gs1ca.cloudfilemanagerapi.CloudfilemanagerApiApplication
+__org.gs1ca.cloudfilemanagerapi.CloudfilemanagerApiApplication__
 
 * With @EnableConfigurationProperties annotation, application can load and use the property values where are in application.properties
 
-org.gs1ca.cloudfilemanagerapi.controller.FileManagerController
+__org.gs1ca.cloudfilemanagerapi.controller.FileManagerController__
 
 * This class is a controller, which is written the REST APIs for uploading and downloading files, uses FileStorageService for storing files in the file system and retrieving them. It returns a payload of type UploadFileResponse after the upload is completed. 
+
+* This has 3 essential methods:
+
+  * uploadFile: upload a sigle file requested
+  
+  * uploadMultipleFiles: upload mutiple files requested
+  
+  * downloadFile: download a sigle file request
+
+
+
+
