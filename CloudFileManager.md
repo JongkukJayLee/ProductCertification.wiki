@@ -9,4 +9,6 @@ This service is written with Java SpringBoot and is deployed on GS1 Canada IBM C
 
 This figure shows the system diagram of CloudFileManager.
 
-https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm1.jpg
+![cfm1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm1.jpg)
+
+
