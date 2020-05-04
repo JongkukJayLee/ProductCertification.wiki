@@ -11,8 +11,8 @@ This figure shows the system diagram of CloudFileManager.
 
 ![cfm1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm1.jpg)
 
-Definition of the working classes
--------------------------------
+Class and Method Definition
+---------------------------
 
 __src/main/resources/application.properties__
 
@@ -57,5 +57,50 @@ __org.gs1ca.cloudfilemanagerapi.exception.FileStorageException__
 __org.gs1ca.cloudfilemanagerapi.exception.CFMFileNotFoundException__
 
 * This class throws an exception when a file that the user is trying to download is not found.
+
+Operation Definition (Restful API)
+------------------------------
+
+__Post file__
+
+This endpoint is to upload a local file requested by subscribers to a specific persistent storage in IBM Cloud.
+
+@param	workDir	String	work directory like product_data_reports 
+
+@param	file	MultipartFile	uploading file
+
+![cfm1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm2.jpg)
+
+__Get file__
+
+This endpoint is to download a single file requested by subscribers from a specific persistent storage in IBM Cloud.
+
+@param	workDir		String	work directory like product_data_reports 
+
+@param	fileName	String	working file name
+
+![cfm1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm3.jpg)
+
+__Get product_data_reports__
+
+This endpoint is to download a product data report file requested by subscribers from a specific persistent storage in IBM Cloud. (It will be deprecated)
+
+@param	requestId	String	request id in ProductDataReportRequest table
+
+@param	fileName	String	working file name
+
+![cfm1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm4.jpg)
+
+__Get product_summary_reports__
+
+This endpoint is to download a product data report file requested by subscribers from a specific persistent storage in IBM Cloud. (It will be deprecated)
+
+@param	requestId	String	request id in ProductDataReportRequest table
+
+@param	fileName	String	working file name
+
+![cfm1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm5.jpg)
+
+
 
 
