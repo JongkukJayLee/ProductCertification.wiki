@@ -118,9 +118,20 @@ In the same way, we can upload a file in "product_summary_reports" by pointing t
 
 ![cfm1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm7.jpg)
 
-__Get file__: Client points the directory (product_data_reports or product_summary_reports) where stores files that client want to download in IBM Cloud and adds the test file (test.txt). After clicking the "Send" button.  we can see the file downloaded.
+__Get file__: Client points the directory (product_data_reports or product_summary_reports) where stores files that client want to download in IBM Cloud and adds the test file (test.txt or test-summary.txt). After clicking the "Send" button.  we can see the file downloaded.
 
 ![cfm1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm8.jpg)
+
+__Get product_data_reports__ and __product_summary_reports__: these endpoints provide the way to download files from product_data_reports and product_summary_reports directories in IBM Cloud. However, those are implemented for following the legacy URI pattern as a backup preparation. So, those will be replaced with 'file' endpoint and will be deprecated.
+
+![cfm1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm9.jpg)
+
+
+
+
+
+
+
 
 
 
