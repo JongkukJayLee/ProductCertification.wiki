@@ -101,6 +101,39 @@ This endpoint is to download a product data report file requested by subscribers
 
 ![cfm1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm5.jpg)
 
+Restful API Test
+----------------
+
+In this section, we will see how to test above APIs from client sides using Postman software.
+
+__Pre-Condition__: The repository must be create in IBM Cloud as a persistent storage. CloudFileManager mounts the persistent directory in Kubernetes deployment yaml.
+
+__Put file__: Client points the directory (product_data_reports or product_summary_reports) where is stored the request file in IBM Cloud and attaches the test file (test.txt). After clicking the "Send" button and getting the response object, we can see the file in the physical directory that client points when uploading.
+
+![cfm1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm6.jpg)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
