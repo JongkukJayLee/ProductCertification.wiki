@@ -16,11 +16,7 @@ Definition of the working classes
 
 __src/main/resources/application.properties__
 
-* This class is a configuration file where we can set the maximum upload file size, request size, and a file upload/download directory
-
-__org.gs1ca.cloudfilemanagerapi.service.FileStorageProperties.java__
-
-* This class is a property binder, which with @ConfigurationProperties annotation, automatically binds the properties defined in the application.properties file to a POJO class.
+* This class is a configuration file where we can set the maximum upload file size, request size, and a file upload/download working directory
 
 __org.gs1ca.cloudfilemanagerapi.CloudfilemanagerApiApplication__
 
@@ -30,13 +26,21 @@ __org.gs1ca.cloudfilemanagerapi.controller.FileManagerController__
 
 * This class is a controller, which is written the REST APIs for uploading and downloading files, uses FileStorageService for storing files in the file system and retrieving them. It returns a payload of type UploadFileResponse after the upload is completed. 
 
-* This has 3 essential methods:
+* This has essential methods:
 
   * uploadFile: this method uploads a single file requested
   
   * uploadMultipleFiles: this method uploads multiple files requested
   
-  * downloadFile: this method downloads a single file request
+  * getDownloadFile: this method downloads a single file requested for product report.
+
+  * productDataReports: this method is to download a single file requested for product report. (it will be deprecated)
+
+  * productDataReportSummary: this method is to download a single file requested for product report. (it will be deprecated)
+
+__org.gs1ca.cloudfilemanagerapi.service.FileStorageProperties.java__
+
+* This class is a property binder, which with @ConfigurationProperties annotation, automatically binds the properties defined in the application.properties file to a POJO class. In this application, it is used to get work directory (getWorkingDir(): work directory + parent directory, which is defined in the properties file).
 
 __org.gs1ca.cloudfilemanagerapi.service.UploadFileResponse__
 
@@ -46,11 +50,11 @@ __org.gs1ca.cloudfilemanagerapi.service.UploadFileResponse.FileStorageService__
 
 * This class is a service for storing files in the file system and retrieving them. 
 
-__org.gs1ca.cloudfilemanagerapi.service.FileStorageException__
+__org.gs1ca.cloudfilemanagerapi.exception.FileStorageException__
 
 * This class throws an exception when an unexpected situation occurs while storing a file in the file system.
 
-__org.gs1ca.cloudfilemanagerapi.service.CFMFileNotFoundException__
+__org.gs1ca.cloudfilemanagerapi.exception.CFMFileNotFoundException__
 
 * This class throws an exception when a file that the user is trying to download is not found.
 
