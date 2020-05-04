@@ -61,6 +61,8 @@ __org.gs1ca.cloudfilemanagerapi.exception.CFMFileNotFoundException__
 Operation Definition (Restful API)
 ------------------------------
 
+The purpose of this section is to provide the testing examples to help client implement this APIs.
+
 __Post file__
 
 This endpoint is to upload a local file requested by subscribers to a specific persistent storage in IBM Cloud.
@@ -112,9 +114,13 @@ __Put file__: Client points the directory (product_data_reports or product_summa
 
 ![cfm1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm6.jpg)
 
+In the same way, we can upload a file in "product_summary_reports" by pointing the directory as a path variable in URL.
 
+![cfm1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm7.jpg)
 
+__Get file__: Client points the directory (product_data_reports or product_summary_reports) where stores files that client want to download in IBM Cloud and adds the test file (test.txt). After clicking the "Send" button.  we can see the file downloaded.
 
+![cfm1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/cloudfilemanager/cfm8.jpg)
 
 
 
