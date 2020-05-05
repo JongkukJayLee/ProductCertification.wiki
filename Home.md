@@ -13,9 +13,14 @@ _**2. Business Cases**_
 
 GS1 Canada Product Certification has three working streams.
 
-Working with Brandbank: providers of digital product content including images (https://www.brandbank.com/)
-Working with Pirel: provider of data management solution to help make Canadian companies’ marketing efforts (http://www.pirel.com/en/who-we-are/documents/Pirel-press-release-GS1-en.pdf)
-Working with GDSN: accurate, real-time data sharing and trade item updates among your subscribed trading partners (https://www.gs1.org/services/gdsn)
+
+
+
+* Working with Brandbank: providers of digital product content including images (https://www.brandbank.com/)
+
+* Working with Pirel: provider of data management solution to help make Canadian companies’ marketing efforts (http://www.pirel.com/en/who-we-are/documents/Pirel-press-release-GS1-en.pdf)
+
+* Working with GDSN: accurate, real-time data sharing and trade item updates among your subscribed trading partners (https://www.gs1.org/services/gdsn)
 The pre-condition for Product Certification is to loading data to the GS1 Canada system called “I&V (ECCnet Image and Validation)”( https://www.gs1ca.org/page.asp?intPageID=899).
 
 I&V creates four types of information according to the purposes: planogram, marketing, e-com, nutritional.
